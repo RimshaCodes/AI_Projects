@@ -60,13 +60,13 @@ class Agent:
 
         config_history = {
             'configurable': {
-                'thread_id': 'session_4l'
+                'thread_id': 'session_4'
 
             }
         }
 
-        state = self.agent.get_state(config)
-        print(state.values['messages'])
+        state = self.agent.get_state(config_history)
+        print(state.values.get('messages', []))
 
 
 def main():
